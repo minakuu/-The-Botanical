@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Botanical Alchemist">
+  <title>The Botanical Alchemist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-animate>
+    <button class="menu-btn" type="button" data-menu-open aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#catalog">Shop</a>
+      <a href="#about">About</a>
+      <a href="#journal">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="logo" href="#home" aria-label="The Botanical Alchemist home">The Botanical</a>
+
+    <nav class="icon-nav" aria-label="Quick actions">
+      <a href="#search" aria-label="Search" title="Search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+      </a>
+      <a href="#favorites" aria-label="Favorites" title="Favorites">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.5c0 5.5-8 10-8 10s-8-4.5-8-10A4.5 4.5 0 0 1 12 5a4.5 4.5 0 0 1 8 3.5Z"></path></svg>
+      </a>
+      <a href="#login" aria-label="Account" title="Account" data-account-link>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.2-6 8-6s6.5 2 8 6"></path></svg>
+      </a>
+      <a href="#cart" aria-label="Cart" title="Cart" class="cart-link">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 13H7L6 8Z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+        <span class="cart-badge" data-cart-count>0</span>
+      </a>
+    </nav>
+  </header>
+
+  <aside class="mobile-drawer" data-drawer>
+    <button class="drawer-close" type="button" data-menu-close aria-label="Close menu">x</button>
+    <a href="#catalog">Shop</a>
+    <a href="#about">About</a>
+    <a href="#journal">Blog</a>
+    <a href="#contact">Contact</a>
+    <a href="#login" data-account-link>Login</a>
+    <a href="#register">Register</a>
+    <a href="#cart">Cart</a>
+  </aside>
+
+  <div class="drawer-backdrop" data-menu-close></div>
+
+  <main id="app" class="page-shell"></main>
+
+  <footer class="site-footer">
+    <div>
+      <h2>The Botanical Alchemist</h2>
+      <p>A dedicated laboratory exploring the intersection of historical botany and high-perfumery. Each scent is a scientific record of a fleeting floral moment.</p>
+    </div>
+    <nav>
+      <span>Concierge</span>
+      <a href="#cart">Shipping & Returns</a>
+      <a href="#about">Sustainability</a>
+      <a href="#contact">Stockists</a>
+    </nav>
+    <nav>
+      <span>Legal</span>
+      <a href="#profile">Privacy Policy</a>
+      <a href="#checkout">Terms of Service</a>
+      <a href="#contact">Accessibility</a>
+    </nav>
+    <p class="copyright">(c) 2024 The Botanical Alchemist. Crafted for the curious.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
